@@ -1,0 +1,51 @@
+{
+  "name": "@vitejs/plugin-react-swc",
+  "version": "4.1.0",
+  "license": "MIT",
+  "author": "Arnaud Barré (https://github.com/ArnaudBarre)",
+  "description": "Speed up your Vite dev server with SWC",
+  "keywords": [
+    "vite",
+    "vite-plugin",
+    "react",
+    "swc",
+    "react-refresh",
+    "fast refresh"
+  ],
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsdown  --watch ./src --watch ../common",
+    "build": "tsdown",
+    "test": "playwright test"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitejs/vite-plugin-react.git",
+    "directory": "packages/plugin-react-swc"
+  },
+  "bugs": {
+    "url": "https://github.com/vitejs/vite-plugin-react/issues"
+  },
+  "homepage": "https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#readme",
+  "dependencies": {
+    "@rolldown/pluginutils": "1.0.0-beta.43",
+    "@swc/core": "^1.13.5"
+  },
+  "peerDependencies": {
+    "vite": "^4 || ^5 || ^6 || ^7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.18.11",
+    "@vitejs/react-common": "workspace:*",
+    "fs-extra": "^11.3.2",
+    "prettier": "^3.0.3",
+    "tsdown": "^0.15.8",
+    "typescript": "^5.9.3"
+  }
+}
