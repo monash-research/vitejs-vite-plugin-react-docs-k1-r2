@@ -1,0 +1,22 @@
+{
+  "name": "@vitejs/test-compiler",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@babel/plugin-transform-react-jsx-development": "^7.27.1",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "workspace:*",
+    "babel-plugin-react-compiler": "19.1.0-rc.3",
+    "typescript": "^5.9.3"
+  }
+}
